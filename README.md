@@ -54,11 +54,20 @@ outputs/              → CSV results
 ## Key Findings
 
 - **56.07%** of employees are female; **43.93%** male
+<img width="1024" height="632" alt="image" src="https://github.com/user-attachments/assets/23ee8415-ec5c-4c8d-b44e-a57bef79eb9f" />
+
 - **Nurses** are the largest profession group, making up **23%** of total workforce
+<img width="1024" height="632" alt="image" src="https://github.com/user-attachments/assets/1b1cf9c0-1038-4c5a-8b2b-319260130f81" />
+ 
 - **44.2%** of employee names had malformed formatting before cleaning, all resolved post-pipeline
+<img width="1024" height="632" alt="image" src="https://github.com/user-attachments/assets/f1cea6f6-bc8a-444e-89b4-7eb6e871a59f" />
+  
 - The workforce is dominated by **Millennials (25–40)** and **Gen X (41–56)**
+<img width="1024" height="622" alt="image" src="https://github.com/user-attachments/assets/7232661b-f047-4b34-9600-41820c98a781" />
+
 - **Specialist Doctors** and **Doctors** combined account for **13%** of total staff
 - Female nurses alone represent **18.42%** of the entire workforce
+ <img width="1024" height="632" alt="image" src="https://github.com/user-attachments/assets/0a5e2e7a-a41a-4345-b06b-eafc4d2f837b" />
 
 ---
 
@@ -136,4 +145,4 @@ Outputs are available as ready-to-use CSV files in the `/outputs` folder — no 
 
 ---
 
-*Part of my data portfolio — Rama Yogaswara*
+*Part of my [data portfolio](https://github.com/ramayogas/data-portofolio) — Rama Yogaswara*
