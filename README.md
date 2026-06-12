@@ -7,7 +7,7 @@
 A structured SQL pipeline for cleaning and analyzing simulated hospital employee data.
 Built to address real-world HR data quality issues and extract workforce insights.
 
-*Tool:** SQL (Sqlite)  
+**Tool:** SQL (Sqlite)
 **Domain:** Human Resource · Health
 **Dataset:** Simulated Dataset
 
